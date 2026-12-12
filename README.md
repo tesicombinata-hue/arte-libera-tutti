@@ -13,7 +13,7 @@ Qui c'è tutto quello che serve per pubblicare: video, caroselli e testi già di
 | **Mar 15** | 13:00 | P10 | Simberg, *L'angelo ferito* | Video | Video | ⏳ In attesa dell'immagine |
 | | 20:30 | P4 | [Copley, *Watson e lo squalo*](contenuti/2026-12-15_P4_watson/) | Video | Carosello | ✅ Pronto |
 | **Mer 16** | 13:00 | P9 | Flavickij, *La principessa Tarakanova* | Video | Carosello | 🔲 Da fare |
-| | 20:30 | P11 | Bastien-Lepage, *Giovanna d'Arco* | Video | Video | 🔲 Da fare |
+| | 20:30 | P11 | [Bastien-Lepage, *Giovanna d'Arco*](contenuti/2026-12-16_P11_giovanna/) | Video | Video | ✅ Pronto |
 | **Gio 17** | 13:00 | P12 | Anna Atkins, le alghe in cianotipia | Video | Video | 🔲 Da fare |
 | | 20:30 | P5 | [David, *Lavoisier e la moglie*](contenuti/2026-12-17_P5_lavoisier/) | Video | Carosello | ✅ Pronto |
 | **Ven 18** | 13:00 | P6 | Codex Gigas | Video | Carosello | 🔲 Da montare |
