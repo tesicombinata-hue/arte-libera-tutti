@@ -20,7 +20,7 @@ Qui c'è tutto quello che serve per pubblicare: video, caroselli e testi già di
 | | 20:30 | P13 | Goya, *Il cane* | Video | Video | 🔲 Da fare |
 | **Sab 19** | 13:00 | P14 | Haeckel, "Lo sguardo" | Video | Video | 🔲 Da fare |
 | | 20:30 | P8 | Pukirev, *Il matrimonio diseguale* | Video | Carosello | 🔲 Da fare |
-| **Dom 20** | 13:00 | P15 | Böcklin, *L'isola dei morti* | Video | Carosello | 🔲 Da fare |
+| **Dom 20** | 13:00 | P15 | [Böcklin, *L'isola dei morti*](contenuti/2026-12-20_P15_bocklin/) | Video | Carosello | ✅ Pronto |
 | | 20:30 | P16 | von Stuck, *Il peccato* | Video | Video | 🔲 Da fare |
 
 Legenda: ✅ approvato e pronto · ⏳ bloccato · 🔲 da fare. Un contenuto compare qui con il link solo quando è approvato.
