@@ -19,7 +19,7 @@ Qui c'è tutto quello che serve per pubblicare: video, caroselli e testi già di
 | **Ven 18** | 13:00 | P6 | [Codex Gigas](contenuti/2026-12-18_P6_codex_gigas/) | Video | Carosello | ✅ Pronto |
 | | 20:30 | P13 | [Goya, *Il cane*](contenuti/2026-12-18_P13_goya_cane/) | Video | Video | ✅ Pronto |
 | **Sab 19** | 13:00 | P14 | Haeckel, "Lo sguardo" | Video | Video | ⏳ In attesa dell'immagine |
-| | 20:30 | P8 | Pukirev, *Il matrimonio diseguale* | Video | Carosello | ⏳ In attesa dell'immagine |
+| | 20:30 | P8 | [Pukirev, *Il matrimonio diseguale*](contenuti/2026-12-19_P8_pukirev/) | Video | Carosello | ✅ Pronto |
 | **Dom 20** | 13:00 | P15 | [Böcklin, *L'isola dei morti*](contenuti/2026-12-20_P15_bocklin/) | Video | Carosello | ✅ Pronto |
 | | 20:30 | P16 | von Stuck, *Il peccato* | Video | Video | ⏳ In attesa dell'immagine |
 
