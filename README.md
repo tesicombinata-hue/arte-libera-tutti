@@ -12,16 +12,16 @@ Qui c'è tutto quello che serve per pubblicare: video, caroselli e testi già di
 | | 20:30 | P3 | [Bosch, *La morte e l'avaro*](contenuti/2026-12-14_P3_bosch/) | Video | Video | ✅ Pronto |
 | **Mar 15** | 13:00 | P10 | Simberg, *L'angelo ferito* | Video | Video | ⏳ In attesa dell'immagine |
 | | 20:30 | P4 | [Copley, *Watson e lo squalo*](contenuti/2026-12-15_P4_watson/) | Video | Carosello | ✅ Pronto |
-| **Mer 16** | 13:00 | P9 | Flavickij, *La principessa Tarakanova* | Video | Carosello | 🔲 Da fare |
+| **Mer 16** | 13:00 | P9 | Flavickij, *La principessa Tarakanova* | Video | Carosello | ⏳ In attesa dell'immagine |
 | | 20:30 | P11 | [Bastien-Lepage, *Giovanna d'Arco*](contenuti/2026-12-16_P11_giovanna/) | Video | Video | ✅ Pronto |
 | **Gio 17** | 13:00 | P12 | [Anna Atkins, le alghe in cianotipia](contenuti/2026-12-17_P12_atkins/) | Video | Video | ✅ Pronto |
 | | 20:30 | P5 | [David, *Lavoisier e la moglie*](contenuti/2026-12-17_P5_lavoisier/) | Video | Carosello | ✅ Pronto |
-| **Ven 18** | 13:00 | P6 | Codex Gigas | Video | Carosello | 🔲 Da montare |
-| | 20:30 | P13 | Goya, *Il cane* | Video | Video | 🔲 Da fare |
-| **Sab 19** | 13:00 | P14 | Haeckel, "Lo sguardo" | Video | Video | 🔲 Da fare |
-| | 20:30 | P8 | Pukirev, *Il matrimonio diseguale* | Video | Carosello | 🔲 Da fare |
+| **Ven 18** | 13:00 | P6 | Codex Gigas | Video | Carosello | ⏳ In attesa dell'immagine |
+| | 20:30 | P13 | Goya, *Il cane* | Video | Video | ⏳ In attesa dell'immagine |
+| **Sab 19** | 13:00 | P14 | Haeckel, "Lo sguardo" | Video | Video | ⏳ In attesa dell'immagine |
+| | 20:30 | P8 | Pukirev, *Il matrimonio diseguale* | Video | Carosello | ⏳ In attesa dell'immagine |
 | **Dom 20** | 13:00 | P15 | [Böcklin, *L'isola dei morti*](contenuti/2026-12-20_P15_bocklin/) | Video | Carosello | ✅ Pronto |
-| | 20:30 | P16 | von Stuck, *Il peccato* | Video | Video | 🔲 Da fare |
+| | 20:30 | P16 | von Stuck, *Il peccato* | Video | Video | ⏳ In attesa dell'immagine |
 
 Legenda: ✅ approvato e pronto · ⏳ bloccato · 🔲 da fare. Un contenuto compare qui con il link solo quando è approvato.
 
