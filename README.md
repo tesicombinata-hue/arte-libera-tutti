@@ -21,7 +21,7 @@ Qui c'è tutto quello che serve per pubblicare: video, caroselli e testi già di
 | **Sab 19** | 13:00 | P14 | Haeckel, "Lo sguardo" | Video | Video | ⏳ In attesa dell'immagine |
 | | 20:30 | P8 | [Pukirev, *Il matrimonio diseguale*](contenuti/2026-12-19_P8_pukirev/) | Video | Carosello | ✅ Pronto |
 | **Dom 20** | 13:00 | P15 | [Böcklin, *L'isola dei morti*](contenuti/2026-12-20_P15_bocklin/) | Video | Carosello | ✅ Pronto |
-| | 20:30 | P16 | von Stuck, *Il peccato* | Video | Video | ⏳ In attesa dell'immagine |
+| | 20:30 | P16 | [von Stuck, *Il peccato*](contenuti/2026-12-20_P16_stuck_peccato/) | Video | Video | ✅ Pronto |
 
 Legenda: ✅ approvato e pronto · ⏳ bloccato · 🔲 da fare. Un contenuto compare qui con il link solo quando è approvato.
 
