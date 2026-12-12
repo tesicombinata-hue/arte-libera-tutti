@@ -11,7 +11,7 @@ Qui c'è tutto quello che serve per pubblicare: video, caroselli e testi già di
 | **Lun 14** | 13:00 | P1 | [Perov, *Trojka*](contenuti/2026-12-14_P1_trojka/) | Video | Carosello | ✅ Pronto |
 | | 20:30 | P3 | [Bosch, *La morte e l'avaro*](contenuti/2026-12-14_P3_bosch/) | Video | Video | ✅ Pronto |
 | **Mar 15** | 13:00 | P10 | Simberg, *L'angelo ferito* | Video | Video | ⏳ In attesa dell'immagine |
-| | 20:30 | P4 | Copley, *Watson e lo squalo* | Video | Carosello | 🔲 Da rifare |
+| | 20:30 | P4 | [Copley, *Watson e lo squalo*](contenuti/2026-12-15_P4_watson/) | Video | Carosello | ✅ Pronto |
 | **Mer 16** | 13:00 | P9 | Flavickij, *La principessa Tarakanova* | Video | Carosello | 🔲 Da fare |
 | | 20:30 | P11 | Bastien-Lepage, *Giovanna d'Arco* | Video | Video | 🔲 Da fare |
 | **Gio 17** | 13:00 | P12 | Anna Atkins, le alghe in cianotipia | Video | Video | 🔲 Da fare |

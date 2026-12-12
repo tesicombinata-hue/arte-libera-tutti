@@ -248,3 +248,14 @@ def render(scenes, path):
         prev_tail = None if last else [s.frame(i) for i in range(s.n - XFADE, s.n)]
         # i fotogrammi di coda si fondono con l'inizio della scena successiva
     p.stdin.close(); p.wait()
+
+def main(S, sigla, nome_video, carosello=False):
+    """python3 progetti/xx.py [contact|render|slides|all]: anteprime, video, foto del carosello in _render/<sigla>/"""
+    out = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "_render", sigla)
+    os.makedirs(out, exist_ok=True)
+    sc = build(S)
+    what = sys.argv[1] if len(sys.argv) > 1 else "contact"
+    if what in ("contact", "all"): contact(sc, f"{out}/anteprime.jpg")
+    if what in ("slides", "all") and carosello: slides(sc, f"{out}/tiktok-carosello")
+    if what in ("render", "all"): render(sc, f"{out}/{nome_video}")
+    return out
