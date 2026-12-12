@@ -36,5 +36,5 @@ def iiif(base, folder, specs, height=2400):
         print(name, r.stdout)
 
 if __name__ == "__main__":
-    if sys.argv[1] == "griglia": print(griglia(*sys.argv[2:]))
+    if sys.argv[1] == "griglia": a = sys.argv[2:]; print(griglia(a[0], a[1] if len(a) > 1 else None, *map(int, a[2:])))
     elif sys.argv[1] == "iiif": iiif(sys.argv[2], sys.argv[3], sys.argv[4:])

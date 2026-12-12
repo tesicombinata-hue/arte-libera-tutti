@@ -15,7 +15,7 @@ Qui c'è tutto quello che serve per pubblicare: video, caroselli e testi già di
 | **Mer 16** | 13:00 | P9 | Flavickij, *La principessa Tarakanova* | Video | Carosello | 🔲 Da fare |
 | | 20:30 | P11 | Bastien-Lepage, *Giovanna d'Arco* | Video | Video | 🔲 Da fare |
 | **Gio 17** | 13:00 | P12 | Anna Atkins, le alghe in cianotipia | Video | Video | 🔲 Da fare |
-| | 20:30 | P5 | David, *Lavoisier e la moglie* | Video | Carosello | 🔲 Da rifare |
+| | 20:30 | P5 | [David, *Lavoisier e la moglie*](contenuti/2026-12-17_P5_lavoisier/) | Video | Carosello | ✅ Pronto |
 | **Ven 18** | 13:00 | P6 | Codex Gigas | Video | Carosello | 🔲 Da montare |
 | | 20:30 | P13 | Goya, *Il cane* | Video | Video | 🔲 Da fare |
 | **Sab 19** | 13:00 | P14 | Haeckel, "Lo sguardo" | Video | Video | 🔲 Da fare |
